@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cross",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "cross": "underend:block/cave_bellflower",
+    "particle": "underend:block/cave_bellflower"
+  }
+}

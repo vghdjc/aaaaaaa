@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "underend:block/tall_turquoise_seagrass_bottom"
+    },
+    "half=upper": {
+      "model": "underend:block/tall_turquoise_seagrass_top"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "id": "underend:retractable_thorns",
+    "count": 1
+  },
+  "pattern": [
+    "PIP",
+    " E "
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:popped_chorus_fruit"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "E": {
+      "item": "minecraft:end_stone"
+    }
+  }
+}

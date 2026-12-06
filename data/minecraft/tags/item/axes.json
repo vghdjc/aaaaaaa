@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "underend:end_stone_axe",
+    "underend:under_end_stone_axe",
+    "underend:ancient_under_end_stone_axe",
+    "underend:deep_under_end_stone_axe"
+  ]
+}

@@ -1,0 +1,1 @@
+{"description": {"translate": "enchantment.underend.smelting", "color": "aqua"}, "supported_items": "#minecraft:pickaxes", "weight": 1, "max_level": 1, "min_cost": {"base": 20, "per_level_above_first": 10}, "max_cost": {"base": 60, "per_level_above_first": 10}, "anvil_cost": 4, "slots": ["mainhand"], "effects": {}, "exclusive_set": ["minecraft:fortune", "minecraft:silk_touch"]}

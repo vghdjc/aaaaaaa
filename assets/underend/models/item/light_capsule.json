@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "underend:item/light_capsule_fill",
+    "layer1": "minecraft:item/glass_bottle"
+  }
+}

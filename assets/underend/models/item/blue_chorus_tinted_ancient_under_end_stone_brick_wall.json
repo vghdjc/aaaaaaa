@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "underend:block/blue_chorus_tinted_ancient_under_end_stone_bricks"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "underend:ancient_under_end_endrite_ore"
+  },
+  "result": {
+    "id": "underend:ancient_under_end_endrite_scrap"
+  },
+  "experience": 2,
+  "cookingtime": 100
+}

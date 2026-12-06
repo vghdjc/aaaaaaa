@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "underend:block/azure_azalea_log",
+    "end": "underend:block/azure_azalea_log_top"
+  }
+}

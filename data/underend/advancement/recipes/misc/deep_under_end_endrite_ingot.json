@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_scrap": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "underend:deep_under_end_endrite_scrap"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_scrap"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "underend:deep_under_end_endrite_ingot"
+    ]
+  }
+}

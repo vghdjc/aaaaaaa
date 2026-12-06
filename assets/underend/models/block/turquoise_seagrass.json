@@ -1,0 +1,6 @@
+{
+  "parent": "underend:block/template_turquoise_seagrass",
+  "textures": {
+    "texture": "underend:block/turquoise_seagrass"
+  }
+}

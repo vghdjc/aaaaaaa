@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "underend:block/turquoise_cave_vines_lit"
+  }
+}

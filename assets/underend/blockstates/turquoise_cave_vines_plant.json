@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "berries=false": {
+      "model": "underend:block/turquoise_cave_vines_plant"
+    },
+    "berries=true": {
+      "model": "underend:block/turquoise_cave_vines_plant_lit"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RRR",
+    "RRR",
+    "RRR"
+  ],
+  "key": {
+    "R": {
+      "item": "underend:cleaned_chorus_root"
+    }
+  },
+  "result": {
+    "id": "underend:large_chorus_root",
+    "count": 1
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "underend:block/end_spark",
+    "spark": "underend:block/end_spark"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        4,
+        8
+      ],
+      "to": [
+        11,
+        12,
+        8
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "texture": "#spark",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#spark",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        8,
+        4,
+        5
+      ],
+      "to": [
+        8,
+        12,
+        11
+      ],
+      "shade": false,
+      "faces": {
+        "east": {
+          "texture": "#spark",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#spark",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

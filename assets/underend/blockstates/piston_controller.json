@@ -1,0 +1,1 @@
+{"variants": {"powered=false": {"model": "underend:block/piston_controller"}, "powered=true": {"model": "underend:block/piston_controller_on"}}}

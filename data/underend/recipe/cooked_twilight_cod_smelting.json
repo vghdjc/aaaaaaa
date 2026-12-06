@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "underend:twilight_cod"
+  },
+  "result": {
+    "id": "underend:cooked_twilight_cod"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

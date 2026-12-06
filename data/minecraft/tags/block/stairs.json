@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "underend:under_end_stone_brick_stairs",
+    "underend:ancient_under_end_stone_brick_stairs",
+    "underend:deep_under_end_stone_brick_stairs",
+    "underend:chorus_tinted_end_stone_brick_stairs",
+    "underend:chorus_tinted_under_end_stone_brick_stairs",
+    "underend:chorus_tinted_ancient_under_end_stone_brick_stairs",
+    "underend:chorus_tinted_deep_under_end_stone_brick_stairs",
+    "underend:turquoise_chorus_tinted_end_stone_brick_stairs",
+    "underend:turquoise_chorus_tinted_under_end_stone_brick_stairs",
+    "underend:turquoise_chorus_tinted_ancient_under_end_stone_brick_stairs",
+    "underend:turquoise_chorus_tinted_deep_under_end_stone_brick_stairs",
+    "underend:blue_chorus_tinted_end_stone_brick_stairs",
+    "underend:blue_chorus_tinted_under_end_stone_brick_stairs",
+    "underend:blue_chorus_tinted_ancient_under_end_stone_brick_stairs",
+    "underend:blue_chorus_tinted_deep_under_end_stone_brick_stairs",
+    "underend:pink_brick_stairs"
+  ]
+}

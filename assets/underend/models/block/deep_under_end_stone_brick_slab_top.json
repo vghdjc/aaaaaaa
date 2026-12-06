@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "underend:block/deep_under_end_stone_bricks",
+    "top": "underend:block/deep_under_end_stone_bricks",
+    "side": "underend:block/deep_under_end_stone_bricks"
+  }
+}

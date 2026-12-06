@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/template_azalea",
+  "textures": {
+    "side": "underend:block/turquoise_azalea_side",
+    "top": "underend:block/turquoise_azalea_top",
+    "plant": "underend:block/turquoise_azalea_plant",
+    "particle": "underend:block/turquoise_azalea_plant"
+  }
+}

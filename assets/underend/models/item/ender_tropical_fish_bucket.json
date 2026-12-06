@@ -1,0 +1,608 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "underend:item/ender_tropical_fish_bucket_0"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_9"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_10"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_11"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_12"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_13"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_14"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 16
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_15"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 17
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_16"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 18
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_17"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 19
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_18"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 20
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_19"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 21
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_20"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 22
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_21"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 23
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_22"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 24
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_23"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 25
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_24"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 26
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_25"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 27
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_26"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 28
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_27"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 29
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_28"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 30
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_29"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 31
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_30"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 32
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_31"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 33
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_32"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 34
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_33"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 35
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_34"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 36
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_35"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 37
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_36"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 38
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_37"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 39
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_38"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 40
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_39"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 41
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_40"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 42
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_41"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 43
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_42"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 44
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_43"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 45
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_44"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 46
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_45"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 47
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_46"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 48
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_47"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 49
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_48"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 50
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_49"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 51
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_50"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 52
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_51"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 53
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_52"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 54
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_53"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 55
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_54"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 56
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_55"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 57
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_56"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 58
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_57"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 59
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_58"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 60
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_59"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 61
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_60"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 62
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_61"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 63
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_62"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 64
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_63"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 65
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_64"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 66
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_65"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 67
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_66"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 68
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_67"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 69
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_68"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 70
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_69"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 71
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_70"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 72
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_71"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 73
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_72"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 74
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_73"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 75
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_74"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 76
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_75"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 77
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_76"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 78
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_77"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 79
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_78"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 80
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_79"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 81
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_80"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 82
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_81"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 83
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_82"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 84
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_83"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 85
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_84"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 86
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_85"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 87
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_86"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 88
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_87"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 89
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_88"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 90
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_89"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 91
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_90"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 92
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_91"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 93
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_92"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 94
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_93"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 95
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_94"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 96
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_95"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 97
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_96"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 98
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_97"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 99
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_98"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 100
+      },
+      "model": "underend:item/ender_tropical_fish_bucket_99"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    {
+      "tag": "underend:azure_azalea_logs"
+    }
+  ],
+  "result": {
+    "id": "underend:azure_azalea_planks",
+    "count": 4
+  }
+}

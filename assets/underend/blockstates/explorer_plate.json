@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "underend:block/explorer_plate"
+    },
+    "powered=true": {
+      "model": "underend:block/explorer_plate_down"
+    }
+  }
+}

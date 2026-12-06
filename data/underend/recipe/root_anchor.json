@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["ARA", "CRC", "ATA"], "key": {"A": {"item": "underend:under_end_stone"}, "C": {"item": "underend:still_flame_coal"}, "R": {"item": "underend:large_chorus_root"}, "T": {"item": "underend:root_totem"}}, "result": {"id": "underend:root_anchor", "count": 1}, "show_notification": false}

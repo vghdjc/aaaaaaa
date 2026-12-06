@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "underend:block/blue_chorus_tinted_end_stone_brick_slab"
+    },
+    "type=top": {
+      "model": "underend:block/blue_chorus_tinted_end_stone_brick_slab_top"
+    },
+    "type=double": {
+      "model": "underend:block/blue_chorus_tinted_end_stone_bricks"
+    }
+  }
+}

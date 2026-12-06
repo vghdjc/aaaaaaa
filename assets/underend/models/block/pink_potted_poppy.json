@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/potted_poppy",
+  "textures": {
+    "flowerpot": "underend:block/pink_flower_pot",
+    "particle": "underend:block/pink_flower_pot"
+  }
+}

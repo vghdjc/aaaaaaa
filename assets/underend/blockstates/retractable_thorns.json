@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "underend:block/retractable_thorns"
+    },
+    "powered=true": {
+      "model": "underend:block/retractable_thorns_on"
+    }
+  }
+}

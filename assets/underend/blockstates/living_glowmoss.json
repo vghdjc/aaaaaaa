@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "underend:block/living_glowmoss"
+    },
+    "lit=true": {
+      "model": "underend:block/living_glowmoss_on"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "underend:ancient_under_end_stone"
+    }
+  },
+  "result": {
+    "id": "underend:ancient_under_end_stone_bricks",
+    "count": 4
+  }
+}

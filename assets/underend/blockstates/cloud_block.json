@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "underend:block/cloud_block" }
+  }
+}

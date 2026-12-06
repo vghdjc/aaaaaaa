@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PPP",
+    "SSS",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "underend:azure_azalea_planks"
+    },
+    "S": {
+      "item": "underend:azure_azalea_slab"
+    }
+  },
+  "result": {
+    "id": "underend:azure_azalea_chiseled_bookshelf"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "key": {
+    "#": {
+      "item": "underend:turquoise_chorus_tinted_ancient_under_end_stone_brick_slab"
+    }
+  },
+  "result": {
+    "id": "underend:turquoise_chorus_tinted_ancient_under_end_stone_brick_pillar",
+    "count": 1
+  }
+}

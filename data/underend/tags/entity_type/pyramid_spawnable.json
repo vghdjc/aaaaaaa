@@ -1,0 +1,41 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "underend:chupacabra",
+      "required": false
+    },
+    {
+      "id": "underend:rooted_zombie",
+      "required": false
+    },
+    {
+      "id": "underend:chorus_archer",
+      "required": false
+    },
+    {
+      "id": "underend:ender_slime",
+      "required": false
+    },
+    {
+      "id": "underend:enderling",
+      "required": false
+    },
+    {
+      "id": "underend:shellback",
+      "required": false
+    },
+    {
+      "id": "underend:scavenger",
+      "required": false
+    },
+    {
+      "id": "underend:cave_jumper",
+      "required": false
+    },
+    {
+      "id": "underend:rift_stalker",
+      "required": false
+    }
+  ]
+}

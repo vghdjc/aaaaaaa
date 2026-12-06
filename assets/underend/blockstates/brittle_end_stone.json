@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "cracked=false": {
+      "model": "underend:block/brittle_end_stone"
+    },
+    "cracked=true": {
+      "model": "underend:block/brittle_end_stone_cracked"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "underend:block/abyss_lantern"
+    },
+    "hanging=true": {
+      "model": "underend:block/abyss_lantern_hanging"
+    }
+  }
+}

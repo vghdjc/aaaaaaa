@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "id": "underend:end_stonecutter",
+    "count": 1
+  },
+  "pattern": [
+    " I ",
+    "EEE"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "E": {
+      "item": "underend:under_end_stone"
+    }
+  }
+}

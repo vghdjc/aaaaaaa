@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "facing=north,mussel=false": {
+      "model": "underend:block/lilac_shell",
+      "y": 0
+    },
+    "facing=north,mussel=true": {
+      "model": "underend:block/lilac_shell_with_mussel",
+      "y": 0
+    },
+    "facing=east,mussel=false": {
+      "model": "underend:block/lilac_shell",
+      "y": 90
+    },
+    "facing=east,mussel=true": {
+      "model": "underend:block/lilac_shell_with_mussel",
+      "y": 90
+    },
+    "facing=south,mussel=false": {
+      "model": "underend:block/lilac_shell",
+      "y": 180
+    },
+    "facing=south,mussel=true": {
+      "model": "underend:block/lilac_shell_with_mussel",
+      "y": 180
+    },
+    "facing=west,mussel=false": {
+      "model": "underend:block/lilac_shell",
+      "y": 270
+    },
+    "facing=west,mussel=true": {
+      "model": "underend:block/lilac_shell_with_mussel",
+      "y": 270
+    }
+  }
+}

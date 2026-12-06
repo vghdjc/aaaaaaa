@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "underend:block/azure_azalea_pressure_plate"
+    },
+    "powered=true": {
+      "model": "underend:block/azure_azalea_pressure_plate_down"
+    }
+  }
+}

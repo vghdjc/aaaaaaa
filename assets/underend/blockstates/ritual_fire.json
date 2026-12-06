@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": [
+      { "model": "underend:block/ritual_fire0" },
+      { "model": "underend:block/ritual_fire1" }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "sound_event": "underend:music.distant_shores",
+  "description": {
+    "translate": "jukebox_song.underend.distant_shores"
+  },
+  "length_in_seconds": 48.0,
+  "comparator_output": 7
+}

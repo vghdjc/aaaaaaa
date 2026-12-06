@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "underend:block/azure_azalea_log"
+    },
+    "axis=x": {
+      "model": "underend:block/azure_azalea_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "underend:block/azure_azalea_log",
+      "x": 90
+    }
+  }
+}

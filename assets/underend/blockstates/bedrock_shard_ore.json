@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "underend:block/bedrock_shard_ore"
+    }
+  }
+}

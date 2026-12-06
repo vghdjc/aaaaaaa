@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_wall_post",
+  "textures": {
+    "wall": "underend:block/blue_chorus_tinted_deep_under_end_stone_bricks"
+  }
+}

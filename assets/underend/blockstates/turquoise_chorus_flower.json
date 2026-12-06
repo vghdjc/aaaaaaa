@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "age=0": { "model": "underend:block/turquoise_chorus_flower" },
+    "age=1": { "model": "underend:block/turquoise_chorus_flower" },
+    "age=2": { "model": "underend:block/turquoise_chorus_flower" },
+    "age=3": { "model": "underend:block/turquoise_chorus_flower" },
+    "age=4": { "model": "underend:block/turquoise_chorus_flower" },
+    "age=5": { "model": "underend:block/turquoise_chorus_flower_dead" }
+  }
+}

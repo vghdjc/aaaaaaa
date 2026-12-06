@@ -1,0 +1,51 @@
+{
+  "textures": {
+    "particle": "underend:block/end_brewing_stand",
+    "stand": "underend:block/end_brewing_stand"
+  },
+  "elements": [
+    {
+      "from": [
+        -0.41,
+        0,
+        8
+      ],
+      "to": [
+        7.59,
+        16,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            0,
+            0,
+            16
+          ],
+          "texture": "#stand"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            8,
+            16
+          ],
+          "texture": "#stand"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -45
+      }
+    }
+  ],
+  "render_type": "minecraft:cutout",
+  "ambientocclusion": false
+}

@@ -1,0 +1,74 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 3,
+        "max": 6
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "underend:chorus_fern"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "underend:twilight_grass"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "underend:turquoise_spore_blossom"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "underend:cave_bellflower"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "underend:ashen_reed"
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 3,
+        "max": 6
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:chorus_fruit"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "underend:turquoise_chorus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "underend:blue_chorus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "underend:turquoise_meal"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "underend:enterid_water_bucket"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.45
+        }
+      ]
+    }
+  ]
+}

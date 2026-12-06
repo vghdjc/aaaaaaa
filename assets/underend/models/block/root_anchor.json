@@ -1,0 +1,1 @@
+{"parent": "minecraft:block/cube", "textures": {"north": "underend:block/root_anchor_front", "south": "underend:block/root_anchor_side", "east": "underend:block/root_anchor_side", "west": "underend:block/root_anchor_side", "up": "underend:block/root_anchor_top", "down": "underend:block/root_anchor_bottom", "particle": "underend:block/root_anchor_side"}}

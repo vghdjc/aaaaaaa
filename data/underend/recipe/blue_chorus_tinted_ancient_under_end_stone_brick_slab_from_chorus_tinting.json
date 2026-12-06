@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "#C#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "underend:ancient_under_end_stone_brick_slab"
+    },
+    "C": {
+      "item": "underend:blue_chorus"
+    }
+  },
+  "result": {
+    "id": "underend:blue_chorus_tinted_ancient_under_end_stone_brick_slab",
+    "count": 8
+  }
+}

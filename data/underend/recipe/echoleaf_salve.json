@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "id": "underend:echoleaf_salve",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "item": "underend:echoleaf_leaf"
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    }
+  ]
+}

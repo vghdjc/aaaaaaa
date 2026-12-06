@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "underend:chorus_tinted_deep_under_end_stone_bricks"
+    }
+  },
+  "result": {
+    "id": "underend:chorus_tinted_deep_under_end_stone_brick_wall",
+    "count": 6
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "underend:block/chorus_dryer"
+    },
+    "age=1": {
+      "model": "underend:block/chorus_dryer_1"
+    },
+    "age=2": {
+      "model": "underend:block/chorus_dryer_2"
+    },
+    "age=3": {
+      "model": "underend:block/chorus_dryer_3"
+    },
+    "age=4": {
+      "model": "underend:block/chorus_dryer_4"
+    }
+  }
+}

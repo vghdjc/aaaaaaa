@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "underend:block/chorus_tinted_end_stone_bricks"
+  }
+}

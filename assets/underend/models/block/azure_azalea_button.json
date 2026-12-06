@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button",
+  "textures": {
+    "texture": "underend:block/azure_azalea_planks"
+  }
+}

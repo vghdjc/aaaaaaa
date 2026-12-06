@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "underend:under_end_plains",
+    "underend:turquoise_forest",
+    "underend:pink_chorus_grove"
+  ],
+  "features": [
+    "underend:hollow_crystal"
+  ],
+  "step": "underground_decoration"
+}

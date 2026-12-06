@@ -1,0 +1,1 @@
+{"type": "underend:under_end", "generator": {"type": "minecraft:flat", "settings": {"biome": "minecraft:the_end", "features": false, "lakes": false, "layers": [{"block": "minecraft:end_stone", "height": 133}], "structure_overrides": ["underend:under_pyramid"]}}}

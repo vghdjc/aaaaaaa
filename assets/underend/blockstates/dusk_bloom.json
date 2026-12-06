@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "open=false": {
+      "model": "underend:block/dusk_bloom"
+    },
+    "open=true": {
+      "model": "underend:block/dusk_bloom_open"
+    }
+  }
+}

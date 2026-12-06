@@ -1,0 +1,15 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "underend:turquoise_forest",
+    "underend:pink_chorus_grove"
+  ],
+  "spawners": [
+    {
+      "type": "underend:root_gnawer",
+      "weight": 3,
+      "minCount": 1,
+      "maxCount": 2
+    }
+  ]
+}

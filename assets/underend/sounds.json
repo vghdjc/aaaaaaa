@@ -1,0 +1,23 @@
+{
+  "pressure_ringing": {
+    "sounds": [
+      {
+        "name": "underend:pressure_ringing",
+        "stream": false
+      }
+    ]
+  },
+  "locust_call": {
+    "sounds": [
+      "underend:locust_call"
+    ]
+  },
+  "music.distant_shores": {
+    "sounds": [
+      {
+        "name": "underend:music/distant_shores",
+        "stream": true
+      }
+    ]
+  }
+}

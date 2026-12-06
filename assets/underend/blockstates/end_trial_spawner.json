@@ -1,0 +1,1 @@
+{"variants": {"phase=0": {"model": "underend:block/end_trial_spawner_inactive"}, "phase=1": {"model": "underend:block/end_trial_spawner"}, "phase=2": {"model": "underend:block/end_trial_spawner"}, "phase=3": {"model": "underend:block/end_trial_spawner_open"}, "phase=4": {"model": "underend:block/end_trial_spawner_inactive"}}}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "underend:turquoise_shell_with_mussel"
+  },
+  "result": {
+    "id": "underend:cooked_turquoise_mussel"
+  },
+  "experience": 0.15,
+  "cookingtime": 200
+}

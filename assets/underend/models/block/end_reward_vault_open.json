@@ -1,0 +1,1 @@
+{"parent": "minecraft:block/template_vault", "textures": {"bottom": "underend:block/end382_vault_bottom", "front": "underend:block/end382_vault_front_ejecting", "side": "underend:block/end382_vault_side_on", "top": "underend:block/end382_vault_top_ejecting"}, "render_type": "minecraft:cutout"}

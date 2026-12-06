@@ -1,0 +1,94 @@
+{
+  "variants": {
+    "facing=east,honey_level=0": {
+      "model": "underend:block/violet_hive",
+      "y": 90
+    },
+    "facing=east,honey_level=1": {
+      "model": "underend:block/violet_hive",
+      "y": 90
+    },
+    "facing=east,honey_level=2": {
+      "model": "underend:block/violet_hive",
+      "y": 90
+    },
+    "facing=east,honey_level=3": {
+      "model": "underend:block/violet_hive",
+      "y": 90
+    },
+    "facing=east,honey_level=4": {
+      "model": "underend:block/violet_hive",
+      "y": 90
+    },
+    "facing=east,honey_level=5": {
+      "model": "underend:block/violet_hive_honey",
+      "y": 90
+    },
+    "facing=north,honey_level=0": {
+      "model": "underend:block/violet_hive"
+    },
+    "facing=north,honey_level=1": {
+      "model": "underend:block/violet_hive"
+    },
+    "facing=north,honey_level=2": {
+      "model": "underend:block/violet_hive"
+    },
+    "facing=north,honey_level=3": {
+      "model": "underend:block/violet_hive"
+    },
+    "facing=north,honey_level=4": {
+      "model": "underend:block/violet_hive"
+    },
+    "facing=north,honey_level=5": {
+      "model": "underend:block/violet_hive_honey"
+    },
+    "facing=south,honey_level=0": {
+      "model": "underend:block/violet_hive",
+      "y": 180
+    },
+    "facing=south,honey_level=1": {
+      "model": "underend:block/violet_hive",
+      "y": 180
+    },
+    "facing=south,honey_level=2": {
+      "model": "underend:block/violet_hive",
+      "y": 180
+    },
+    "facing=south,honey_level=3": {
+      "model": "underend:block/violet_hive",
+      "y": 180
+    },
+    "facing=south,honey_level=4": {
+      "model": "underend:block/violet_hive",
+      "y": 180
+    },
+    "facing=south,honey_level=5": {
+      "model": "underend:block/violet_hive_honey",
+      "y": 180
+    },
+    "facing=west,honey_level=0": {
+      "model": "underend:block/violet_hive",
+      "y": 270
+    },
+    "facing=west,honey_level=1": {
+      "model": "underend:block/violet_hive",
+      "y": 270
+    },
+    "facing=west,honey_level=2": {
+      "model": "underend:block/violet_hive",
+      "y": 270
+    },
+    "facing=west,honey_level=3": {
+      "model": "underend:block/violet_hive",
+      "y": 270
+    },
+    "facing=west,honey_level=4": {
+      "model": "underend:block/violet_hive",
+      "y": 270
+    },
+    "facing=west,honey_level=5": {
+      "model": "underend:block/violet_hive_honey",
+      "y": 270
+    }
+  }
+}

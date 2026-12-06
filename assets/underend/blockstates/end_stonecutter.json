@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "underend:block/end_stonecutter",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "underend:block/end_stonecutter",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "underend:block/end_stonecutter",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "underend:block/end_stonecutter",
+      "y": 270
+    }
+  }
+}

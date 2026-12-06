@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "underend:block/ancient_under_end_copper_ore"
+  }
+}

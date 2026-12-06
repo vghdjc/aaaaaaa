@@ -1,0 +1,1 @@
+{"type": "neoforge:add_spawns", "biomes": ["underend:pink_chorus_grove", "underend:turquoise_forest"], "spawners": [{"type": "underend:rift_stalker", "weight": 3, "minCount": 1, "maxCount": 1}]}

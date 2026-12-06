@@ -1,0 +1,1 @@
+{"type": "minecraft:chest", "pools": [{"rolls": 1, "entries": [{"type": "minecraft:item", "name": "underend:green_enchanting_seal", "weight": 60}, {"type": "minecraft:item", "name": "underend:azure_enchanting_seal", "weight": 30}, {"type": "minecraft:item", "name": "underend:ancient_enchanting_seal", "weight": 10}]}]}

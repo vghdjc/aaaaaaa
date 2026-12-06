@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "underend:turquoise_chorus_tinted_deep_under_end_stone_bricks"
+  },
+  "result": {
+    "id": "underend:turquoise_chorus_tinted_deep_under_end_stone_brick_slab",
+    "count": 2
+  }
+}

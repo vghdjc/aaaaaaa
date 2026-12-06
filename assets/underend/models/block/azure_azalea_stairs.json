@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "underend:block/azure_azalea_planks",
+    "side": "underend:block/azure_azalea_planks",
+    "top": "underend:block/azure_azalea_planks"
+  }
+}

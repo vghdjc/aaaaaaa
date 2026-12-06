@@ -1,0 +1,1 @@
+Cave Jumper model, adapted texture and crouching animation: BrownMoe (Schpalrbo), Enhanced Cave Noise.jar. Source listing: Public Domain. Original Cave Dweller concept: Gargin. https://www.curseforge.com/minecraft/mc-mods/enhanced-cave-noise-jar/files/4656131

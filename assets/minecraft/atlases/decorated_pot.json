@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {
+      "type": "single",
+      "resource": "underend:entity/decorated_pot/pink_base"
+    },
+    {
+      "type": "single",
+      "resource": "underend:entity/decorated_pot/pink_side"
+    }
+  ]
+}

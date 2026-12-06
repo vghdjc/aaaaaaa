@@ -1,0 +1,57 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "minecraft:block/cauldron"
+      }
+    },
+    {
+      "when": {
+        "stage": "0"
+      },
+      "apply": {
+        "model": "underend:block/acid_cauldron_0"
+      }
+    },
+    {
+      "when": {
+        "stage": "1"
+      },
+      "apply": {
+        "model": "underend:block/acid_cauldron_1"
+      }
+    },
+    {
+      "when": {
+        "stage": "2"
+      },
+      "apply": {
+        "model": "underend:block/acid_cauldron_2"
+      }
+    },
+    {
+      "when": {
+        "stage": "3"
+      },
+      "apply": {
+        "model": "underend:block/acid_cauldron_3"
+      }
+    },
+    {
+      "when": {
+        "stage": "4"
+      },
+      "apply": {
+        "model": "underend:block/acid_cauldron_4"
+      }
+    },
+    {
+      "when": {
+        "stage": "5"
+      },
+      "apply": {
+        "model": "underend:block/acid_cauldron_5"
+      }
+    }
+  ]
+}

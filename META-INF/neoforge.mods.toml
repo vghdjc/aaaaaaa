@@ -1,0 +1,34 @@
+modLoader = "kotlinforforge"
+loaderVersion = "[5,)"
+license = "MIT"
+
+[[mods]]
+modId = "underend"
+version = "0.1.5-test-fixed636"
+displayName = "The Under End"
+authors = "Sverbuch"
+description = "A new dimension below the End."
+
+[[dependencies.underend]]
+    modId = "neoforge"
+    type = "required"
+    versionRange = "[21.1,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.underend]]
+    modId = "minecraft"
+    type = "required"
+    versionRange = "[1.21.1,1.22)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.underend]]
+    modId = "kotlinforforge"
+    type = "required"
+    versionRange = "[5,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[mixins]]
+config = "underend.mixins.json"

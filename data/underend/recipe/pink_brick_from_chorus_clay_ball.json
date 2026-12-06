@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "underend:chorus_clay_ball"
+  },
+  "result": {
+    "id": "underend:pink_brick",
+    "count": 1
+  },
+  "experience": 0.3,
+  "cookingtime": 200
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    "M M",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "underend:under_end_stone"
+    }
+  },
+  "result": {
+    "id": "underend:under_end_stone_furnace",
+    "count": 1
+  }
+}

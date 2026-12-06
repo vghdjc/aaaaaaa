@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "decorations", "pattern": ["PPP", "PPP", " S "], "key": {"P": {"item": "underend:azure_azalea_planks"}, "S": {"item": "minecraft:stick"}}, "result": {"id": "underend:azure_azalea_sign", "count": 3}}

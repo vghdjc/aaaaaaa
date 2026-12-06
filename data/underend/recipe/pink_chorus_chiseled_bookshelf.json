@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PPP",
+    "SSS",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "underend:pink_chorus_planks"
+    },
+    "S": {
+      "item": "underend:pink_chorus_slab"
+    }
+  },
+  "result": {
+    "id": "underend:pink_chorus_chiseled_bookshelf"
+  }
+}

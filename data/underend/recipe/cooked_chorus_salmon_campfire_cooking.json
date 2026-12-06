@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "underend:chorus_salmon"
+  },
+  "result": {
+    "id": "underend:cooked_chorus_salmon"
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

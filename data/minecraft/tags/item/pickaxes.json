@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "underend:end_stone_pickaxe",
+    "underend:under_end_stone_pickaxe",
+    "underend:ancient_under_end_stone_pickaxe",
+    "underend:deep_under_end_stone_pickaxe"
+  ]
+}

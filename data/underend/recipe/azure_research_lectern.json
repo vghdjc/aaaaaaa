@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    " T ",
+    "TTT"
+  ],
+  "key": {
+    "S": {
+      "item": "underend:azure_azalea_slab"
+    },
+    "T": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "underend:azure_research_lectern",
+    "count": 1
+  }
+}

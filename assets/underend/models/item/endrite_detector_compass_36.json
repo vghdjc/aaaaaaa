@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "underend:item/endrite_detector_compass_36"
+  }
+}

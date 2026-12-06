@@ -1,0 +1,56 @@
+{
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "minecraft:block/cauldron_side",
+    "acid": "underend:block/cauldron_acid",
+    "root": "underend:item/chorus_tuber"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        11,
+        2
+      ],
+      "to": [
+        14,
+        11,
+        14
+      ],
+      "faces": {
+        "up": {
+          "texture": "#acid",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        11.05,
+        3.5
+      ],
+      "to": [
+        12.5,
+        11.05,
+        12.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#root",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "#C#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "underend:deep_under_end_stone_bricks"
+    },
+    "C": {
+      "item": "underend:turquoise_chorus"
+    }
+  },
+  "result": {
+    "id": "underend:turquoise_chorus_tinted_deep_under_end_stone_bricks",
+    "count": 8
+  }
+}

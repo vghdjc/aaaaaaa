@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "underend:deep_under_end_abyss_shard_ore",
+    "underend:deep_under_end_coal_ore",
+    "underend:deep_under_end_copper_ore",
+    "underend:deep_under_end_diamond_ore",
+    "underend:deep_under_end_emerald_ore",
+    "underend:deep_under_end_endrite_ore",
+    "underend:deep_under_end_gold_ore",
+    "underend:deep_under_end_iron_ore",
+    "underend:deep_under_end_lapis_ore",
+    "underend:deep_under_end_redstone_ore"
+  ]
+}

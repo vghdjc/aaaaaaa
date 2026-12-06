@@ -1,0 +1,148 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "up",
+        "receiver": "false"
+      },
+      "apply": {
+        "model": "underend:block/hollow_crystal",
+        "x": 0,
+        "y": 0,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "receiver": "true"
+      },
+      "apply": {
+        "model": "underend:block/hollow_crystal_receiver",
+        "x": 0,
+        "y": 0,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "receiver": "false"
+      },
+      "apply": {
+        "model": "underend:block/hollow_crystal",
+        "x": 180,
+        "y": 0,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "receiver": "true"
+      },
+      "apply": {
+        "model": "underend:block/hollow_crystal_receiver",
+        "x": 180,
+        "y": 0,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "receiver": "false"
+      },
+      "apply": {
+        "model": "underend:block/hollow_crystal",
+        "x": 90,
+        "y": 0,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "receiver": "true"
+      },
+      "apply": {
+        "model": "underend:block/hollow_crystal_receiver",
+        "x": 90,
+        "y": 0,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "receiver": "false"
+      },
+      "apply": {
+        "model": "underend:block/hollow_crystal",
+        "x": 90,
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "receiver": "true"
+      },
+      "apply": {
+        "model": "underend:block/hollow_crystal_receiver",
+        "x": 90,
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "receiver": "false"
+      },
+      "apply": {
+        "model": "underend:block/hollow_crystal",
+        "x": 90,
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "receiver": "true"
+      },
+      "apply": {
+        "model": "underend:block/hollow_crystal_receiver",
+        "x": 90,
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "receiver": "false"
+      },
+      "apply": {
+        "model": "underend:block/hollow_crystal",
+        "x": 90,
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "receiver": "true"
+      },
+      "apply": {
+        "model": "underend:block/hollow_crystal_receiver",
+        "x": 90,
+        "y": 270,
+        "uvlock": true
+      }
+    }
+  ]
+}

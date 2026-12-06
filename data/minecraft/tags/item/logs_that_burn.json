@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#underend:azure_azalea_logs",
+    "underend:pink_chorus_log",
+    "underend:pink_chorus_wood",
+    "underend:stripped_pink_chorus_log",
+    "underend:stripped_pink_chorus_wood"
+  ]
+}

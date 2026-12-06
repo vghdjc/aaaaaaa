@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "underend:block/pink_chorus_log"
+    },
+    "axis=x": {
+      "model": "underend:block/pink_chorus_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "underend:block/pink_chorus_log",
+      "x": 90
+    }
+  }
+}

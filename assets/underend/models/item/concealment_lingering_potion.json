@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "underend:item/vanilla606_potion_overlay",
+    "layer1": "underend:item/vanilla606_lingering_potion"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "underend:lilac_shell_with_mussel"
+  },
+  "result": {
+    "id": "underend:cooked_lilac_mussel"
+  },
+  "experience": 0.15,
+  "cookingtime": 600
+}

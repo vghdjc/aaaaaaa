@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/carpet",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "wool": "underend:block/pink_leaf_litter",
+    "particle": "underend:block/pink_leaf_litter"
+  }
+}

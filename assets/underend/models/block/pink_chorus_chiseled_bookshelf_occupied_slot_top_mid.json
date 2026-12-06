@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_chiseled_bookshelf_slot_top_mid",
+  "textures": {
+    "texture": "underend:block/pink_chorus_chiseled_bookshelf_occupied"
+  }
+}

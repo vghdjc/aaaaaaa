@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "underend:ancient_under_end_stone"
+  },
+  "result": {
+    "id": "underend:ancient_under_end_stone_bricks",
+    "count": 1
+  }
+}

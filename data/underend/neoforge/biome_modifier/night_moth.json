@@ -1,0 +1,16 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "underend:under_end_plains",
+    "underend:turquoise_forest",
+    "underend:pink_chorus_grove"
+  ],
+  "spawners": [
+    {
+      "type": "underend:night_moth",
+      "weight": 6,
+      "minCount": 1,
+      "maxCount": 2
+    }
+  ]
+}

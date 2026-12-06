@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/template_chorus_flower",
+  "textures": {
+    "texture": "underend:block/blue_chorus_flower",
+    "bottom": "underend:block/blue_chorus_flower_bottom",
+    "particle": "underend:block/blue_chorus_flower"
+  }
+}

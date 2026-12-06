@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "underend:item/ancient_under_end_stone_axe"
+  }
+}

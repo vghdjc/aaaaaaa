@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "equipment", "pattern": [" PS", "T S", " PS"], "key": {"P": {"item": "minecraft:popped_chorus_fruit"}, "S": {"item": "minecraft:string"}, "T": {"item": "minecraft:stick"}}, "result": {"id": "underend:chorus_bow", "count": 1}}

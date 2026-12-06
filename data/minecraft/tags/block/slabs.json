@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "underend:under_end_stone_brick_slab",
+    "underend:ancient_under_end_stone_brick_slab",
+    "underend:deep_under_end_stone_brick_slab",
+    "underend:chorus_tinted_end_stone_brick_slab",
+    "underend:chorus_tinted_under_end_stone_brick_slab",
+    "underend:chorus_tinted_ancient_under_end_stone_brick_slab",
+    "underend:chorus_tinted_deep_under_end_stone_brick_slab",
+    "underend:turquoise_chorus_tinted_end_stone_brick_slab",
+    "underend:turquoise_chorus_tinted_under_end_stone_brick_slab",
+    "underend:turquoise_chorus_tinted_ancient_under_end_stone_brick_slab",
+    "underend:turquoise_chorus_tinted_deep_under_end_stone_brick_slab",
+    "underend:blue_chorus_tinted_end_stone_brick_slab",
+    "underend:blue_chorus_tinted_under_end_stone_brick_slab",
+    "underend:blue_chorus_tinted_ancient_under_end_stone_brick_slab",
+    "underend:blue_chorus_tinted_deep_under_end_stone_brick_slab",
+    "underend:pink_brick_slab"
+  ]
+}

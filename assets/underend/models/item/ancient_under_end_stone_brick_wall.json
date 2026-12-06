@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "underend:block/ancient_under_end_stone_bricks"
+  }
+}

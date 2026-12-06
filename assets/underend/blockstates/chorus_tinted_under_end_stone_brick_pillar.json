@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "underend:block/chorus_tinted_under_end_stone_brick_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "underend:block/chorus_tinted_under_end_stone_brick_pillar"
+    },
+    "axis=z": {
+      "model": "underend:block/chorus_tinted_under_end_stone_brick_pillar",
+      "x": 90
+    }
+  }
+}

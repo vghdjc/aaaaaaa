@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "water=0": {
+      "model": "underend:block/dew_collector"
+    },
+    "water=1": {
+      "model": "underend:block/dew_collector_1"
+    },
+    "water=2": {
+      "model": "underend:block/dew_collector_2"
+    },
+    "water=3": {
+      "model": "underend:block/dew_collector_3"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.sverbuch.underend.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BrewingFuelSlotMixin",
+    "BrewingStandBlockEntityMixin",
+    "BrewingPotionSlotMixin",
+    "BrewingIngredientSlotMixin",
+    "DungeonChunkGuard408",
+    "DungeonDisplay409",
+    "DungeonBlockDisplay409",
+    "CrossbowLoad415",
+    "ReserveCrossbow415",
+    "ShelfSync416",
+    "BookName416",
+    "ExperienceRepair433",
+    "MobBucket439",
+    "AquariumWater442",
+    "AquariumControl442",
+    "BlueprintMenu537",
+    "BlueprintResult537",
+    "PyramidCommand547",
+    "EnteridBubbleHook562",
+    "EnteridSoulSand562",
+    "EnteridSourceLift567",
+    "CreativeTabIsolation596",
+    "ConcealmentEntity605",
+    "StarterCategory607"
+  ],
+  "client": [
+    "BrewingStandScreenContextMixin",
+    "PreciseMining415",
+    "DungeonCreativeCache524",
+    "BlueprintScreen537",
+    "EnteridSourceParticles567",
+    "ReverseBookBridge600",
+    "ReversePageBridge600"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

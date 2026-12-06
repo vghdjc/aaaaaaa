@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "underend:azure_azalea_chiseled_bookshelf",
+    "underend:pink_chorus_chiseled_bookshelf",
+    "underend:violet_hive",
+    "underend:chorus_crafting_table",
+    "underend:azure_crafting_table",
+    "underend:pink_chorus_barrel",
+    "underend:azure_azalea_barrel",
+    "underend:chorus_ladder",
+    "underend:chorus_dryer"
+  ]
+}

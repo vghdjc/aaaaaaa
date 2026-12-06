@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["PSP", "P P", "PSP"], "key": {"P": {"item": "underend:pink_chorus_planks"}, "S": {"item": "underend:pink_chorus_slab"}}, "result": {"id": "underend:pink_chorus_barrel", "count": 1}}

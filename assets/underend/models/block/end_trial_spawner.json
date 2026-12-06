@@ -1,0 +1,1 @@
+{"parent": "minecraft:block/cube_bottom_top_inner_faces", "textures": {"bottom": "underend:block/end382_trial_spawner_bottom", "side": "underend:block/end382_trial_spawner_side_active", "top": "underend:block/end382_trial_spawner_top_active"}, "render_type": "minecraft:cutout"}

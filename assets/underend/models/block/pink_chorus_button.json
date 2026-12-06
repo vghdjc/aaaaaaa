@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button",
+  "textures": {
+    "texture": "underend:block/pink_chorus_planks"
+  }
+}

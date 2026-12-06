@@ -1,0 +1,230 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "underend:item/endrite_detector"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "underend:item/endrite_detector_compass_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "underend:item/endrite_detector_compass_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "underend:item/endrite_detector_compass_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "underend:item/endrite_detector_compass_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "underend:item/endrite_detector_compass_5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "underend:item/endrite_detector_compass_6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "underend:item/endrite_detector_compass_7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "underend:item/endrite_detector_compass_8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "underend:item/endrite_detector_compass_9"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "underend:item/endrite_detector_compass_10"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "underend:item/endrite_detector_compass_11"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "underend:item/endrite_detector_compass_12"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13
+      },
+      "model": "underend:item/endrite_detector_compass_13"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14
+      },
+      "model": "underend:item/endrite_detector_compass_14"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15
+      },
+      "model": "underend:item/endrite_detector_compass_15"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 16
+      },
+      "model": "underend:item/endrite_detector_compass_16"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 17
+      },
+      "model": "underend:item/endrite_detector_compass_17"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 18
+      },
+      "model": "underend:item/endrite_detector_compass_18"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 19
+      },
+      "model": "underend:item/endrite_detector_compass_19"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 20
+      },
+      "model": "underend:item/endrite_detector_compass_20"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 21
+      },
+      "model": "underend:item/endrite_detector_compass_21"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 22
+      },
+      "model": "underend:item/endrite_detector_compass_22"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 23
+      },
+      "model": "underend:item/endrite_detector_compass_23"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 24
+      },
+      "model": "underend:item/endrite_detector_compass_24"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 25
+      },
+      "model": "underend:item/endrite_detector_compass_25"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 26
+      },
+      "model": "underend:item/endrite_detector_compass_26"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 27
+      },
+      "model": "underend:item/endrite_detector_compass_27"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 28
+      },
+      "model": "underend:item/endrite_detector_compass_28"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 29
+      },
+      "model": "underend:item/endrite_detector_compass_29"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 30
+      },
+      "model": "underend:item/endrite_detector_compass_30"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 31
+      },
+      "model": "underend:item/endrite_detector_compass_31"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 32
+      },
+      "model": "underend:item/endrite_detector_compass_32"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 33
+      },
+      "model": "underend:item/endrite_detector_compass_33"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 34
+      },
+      "model": "underend:item/endrite_detector_compass_34"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 35
+      },
+      "model": "underend:item/endrite_detector_compass_35"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 36
+      },
+      "model": "underend:item/endrite_detector_compass_36"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 37
+      },
+      "model": "underend:item/endrite_detector_compass_37"
+    }
+  ]
+}

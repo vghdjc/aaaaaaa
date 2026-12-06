@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "underend:chorus_tinted_ancient_under_end_stone_bricks"
+    }
+  },
+  "result": {
+    "id": "underend:chorus_tinted_ancient_under_end_stone_brick_stairs",
+    "count": 4
+  }
+}

@@ -1,0 +1,1 @@
+{"type": "minecraft:smoking", "category": "food", "ingredient": {"item": "underend:fluff_mutton"}, "result": {"id": "underend:cooked_fluff_mutton"}, "experience": 0.35, "cookingtime": 100}

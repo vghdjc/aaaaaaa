@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "underend:block/ashen_reed_bottom"
+    },
+    "half=upper": {
+      "model": "underend:block/ashen_reed_top"
+    }
+  }
+}

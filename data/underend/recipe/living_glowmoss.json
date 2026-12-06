@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "id": "underend:living_glowmoss",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "underend:turquoise_moss"
+    },
+    {
+      "item": "minecraft:glowstone_dust"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "underend:pink_bricks"
+    }
+  },
+  "result": {
+    "id": "underend:pink_brick_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "underend:block/temporary_end_spark"
+    }
+  }
+}

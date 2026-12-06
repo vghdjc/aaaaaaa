@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "underend:block/echoleaf",
+        "y": 0
+      },
+      {
+        "model": "underend:block/echoleaf",
+        "y": 90
+      },
+      {
+        "model": "underend:block/echoleaf",
+        "y": 180
+      },
+      {
+        "model": "underend:block/echoleaf",
+        "y": 270
+      }
+    ]
+  }
+}

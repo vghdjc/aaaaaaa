@@ -1,0 +1,1 @@
+{"parent": "minecraft:block/cube_bottom_top", "textures": {"top": "underend:block/dungeon_controller", "bottom": "underend:block/polished_ivory_stone", "side": "underend:block/dungeon_controller"}}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "underend:block/turquoise_chorus_tinted_ancient_under_end_stone_brick_pillar_top",
+    "side": "underend:block/turquoise_chorus_tinted_ancient_under_end_stone_brick_pillar"
+  }
+}

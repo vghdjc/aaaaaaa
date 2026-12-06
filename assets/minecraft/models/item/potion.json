@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/potion_overlay",
+    "layer1": "minecraft:item/potion"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 23801
+      },
+      "model": "underend:item/cloud_walk_potion"
+    },
+    {
+      "predicate": {
+        "underend:cloud_walk": 1
+      },
+      "model": "underend:item/cloud_walk_potion"
+    },
+    {
+      "predicate": {
+        "underend:concealment": 1
+      },
+      "model": "underend:item/concealment_potion"
+    }
+  ]
+}

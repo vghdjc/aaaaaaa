@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "underend:azure_azalea_log",
+    "underend:azure_azalea_wood",
+    "underend:stripped_azure_azalea_log",
+    "underend:stripped_azure_azalea_wood"
+  ]
+}

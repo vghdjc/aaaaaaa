@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " C ",
+    " R ",
+    "EEE"
+  ],
+  "key": {
+    "C": {
+      "item": "underend:hollow_crystal"
+    },
+    "R": {
+      "item": "minecraft:comparator"
+    },
+    "E": {
+      "item": "minecraft:end_stone"
+    }
+  },
+  "result": {
+    "id": "underend:memory_crystal",
+    "count": 1
+  }
+}

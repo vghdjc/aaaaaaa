@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "underend:ancient_under_end_endrite_scrap"
+    },
+    {
+      "item": "underend:ancient_under_end_endrite_scrap"
+    },
+    {
+      "item": "underend:ancient_under_end_endrite_scrap"
+    },
+    {
+      "item": "underend:ancient_under_end_endrite_scrap"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "minecraft:diamond"
+    }
+  ],
+  "result": {
+    "id": "underend:ancient_under_end_endrite_ingot",
+    "count": 1
+  }
+}

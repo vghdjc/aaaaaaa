@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": ["EEE", "ESE", "EEE"], "key": {"E": {"item": "minecraft:end_stone"}, "S": {"item": "underend:abyss_spark"}}, "result": {"id": "underend:concentrated_end_stone", "count": 1}}

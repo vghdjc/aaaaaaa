@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "GGG",
+    "G G",
+    "SSS"
+  ],
+  "key": {
+    "G": {
+      "item": "underend:end_glass"
+    },
+    "S": {
+      "item": "minecraft:smooth_stone_slab"
+    }
+  },
+  "result": {
+    "id": "underend:terrarium",
+    "count": 1
+  }
+}
